@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wolf Club - Exclusive Earning Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #ffcc00;
+            --gold-dark: #b89600;
+            --accent: #ffffff;
+            --bg: #05070a;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg);
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(255, 204, 0, 0.05) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(255, 255, 255, 0.05) 0%, transparent 40%);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        /* Luxury Animations */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        @keyframes reveal {
+            from { opacity: 0; clip-path: inset(0 0 100% 0); }
+            to { opacity: 1; clip-path: inset(0 0 0 0); }
+        }
+
+        .main-container {
+            position: relative;
+            text-align: center;
+            width: 90%;
+            max-width: 450px;
+            padding: 60px 30px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 50px;
+            backdrop-filter: blur(25px);
+            animation: reveal 1s ease-out;
+            box-shadow: 0 40px 100px rgba(0,0,0,0.8);
+        }
+
+        /* Animated Wolf Icon */
+        .wolf-icon {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 30px;
+            background: linear-gradient(135deg, var(--gold), #fff);
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: float 4s ease-in-out infinite;
+            box-shadow: 0 15px 40px rgba(255, 204, 0, 0.2);
+        }
+
+        h1 {
+            font-size: 42px;
+            font-weight: 900;
+            margin: 0;
+            letter-spacing: -1px;
+            background: linear-gradient(to bottom, #fff 40%, var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .tagline {
+            font-size: 14px;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+            font-weight: 700;
+            opacity: 0.9;
+        }
+
+        .desc {
+            font-size: 16px;
+            opacity: 0.6;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        /* Gold Button Styling */
+        .btn-gold {
+            display: block;
+            background: linear-gradient(to right, var(--gold), var(--gold-dark));
+            color: #000;
+            text-decoration: none;
+            padding: 22px;
+            border-radius: 24px;
+            font-size: 20px;
+            font-weight: 800;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 30px rgba(255, 204, 0, 0.3);
+        }
+
+        .btn-gold:hover {
+            transform: scale(1.05) translateY(-5px);
+            box-shadow: 0 20px 50px rgba(255, 204, 0, 0.5);
+            filter: brightness(1.1);
+        }
+
+        /* Feature Section */
+        .grid {
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            text-align: left;
+        }
+
+        .item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .item span {
+            color: var(--gold);
+            margin-right: 5px;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 11px;
+            opacity: 0.3;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="wolf-icon">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="#000">
+                <path d="M12 2L9 7L4 8L7 12L5 17L10 15L12 22L14 15L19 17L17 12L20 8L15 7L12 2Z"/>
+            </svg>
+        </div>
+
+        <div class="tagline">Official Release</div>
+        <h1>WOLF CLUB</h1>
+        
+        <p class="desc">
+            The world's most elite earning community. Join thousands of users earning daily rewards. 
+        </p>
+
+        <a href="https://files.catbox.moe/8y55il.apk" class="btn-gold">
+            DOWNLOAD APK
+        </a>
+
+        <div class="grid">
+            <div class="item"><span>✦</span> Fast Withdraw</div>
+            <div class="item"><span>✦</span> 24/7 Support</div>
+            <div class="item"><span>✦</span> Secure App</div>
+            <div class="item"><span>✦</span> No Ads</div>
+        </div>
+
+        <div class="footer">
+            EST. 2026 • WOLF CLUB INTERNATIONAL
+        </div>
+    </div>
+
+</body>
+</html>
